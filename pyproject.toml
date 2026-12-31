@@ -1,3 +1,22 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-kit"
+version = "0.1.0"
+description = "Ready-made parts for games in Python with pygame"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+# The version of requirements.txt, which also holds its hashes: this file
+# has no place for them.
+dependencies = ["pygame-ce==2.5.9"]
+
+[tool.setuptools]
+packages = ["game_kit"]
+
 [tool.ruff]
 line-length = 120
 
