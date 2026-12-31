@@ -1,0 +1,17 @@
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.format]
+quote-style = "preserve"
+
+[tool.ruff.lint]
+# Errors, names, docs of what is public, line length, silent exceptions
+# and the newline at the end of a file.
+select = ["E", "F", "W", "B", "N", "I", "BLE", "S110", "D101", "D102", "D103", "SIM", "UP"]
+
+[tool.ruff.lint.isort]
+lines-after-imports = 2
+
+[tool.ruff.lint.per-file-ignores]
+# The name of a test says what it checks.
+"tests/*" = ["D"]
